@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/E27-25"><img src="assets/quest-switch.svg" height="40" alt="Switch theme: Synthwave (main profile)" /></a>
+  <a href="https://github.com/E27-25/E27-25/blob/main/README-synthwave.md"><img src="assets/quest-switch.svg" height="40" alt="Switch theme: Synthwave" /></a> &nbsp; <a href="https://github.com/E27-25"><sub><b>← back to the main profile</b></sub></a>
 </p>
 
 <img src="assets/quest-divider.svg" width="100%" alt="" />
