@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/fern/news.svg" width="100%" alt="Latest: released preferkv; PREFER and Mahatsachan or Mirage? at iSAI-NLP 2026 (Nov 19–21); presented at ICITEE 2026 in Lombok and BMEiCON 2026 in Fukuoka; started Year 4 at Musashino University in Tokyo; joined Asia Energy Tech and presented HIKARI at ITC-CSCC 2026; now studying LLM energy consumption.">
+  <img src="assets/fern/news.svg" width="100%" alt="Latest: released preferkv; presented PREFER and Mahatsachan or Mirage? at iSAI-NLP 2026, and our LLM energy paper at eNergetics 2026; presented at ICITEE 2026 in Lombok and BMEiCON 2026 in Fukuoka; started Year 4 at Musashino University in Tokyo; joined Asia Energy Tech and presented HIKARI at ITC-CSCC 2026; now studying LLM energy consumption.">
 </p>
 
 <img src="assets/fern/divider.svg" width="100%" alt="">
@@ -33,7 +33,7 @@
 <img src="assets/fern/divider.svg" width="100%" alt="">
 
 <p align="center">
-  <img src="assets/fern/paperhead.svg" width="100%" alt="Research 2026: ten papers in one year, 8 as first author, 2 in IEEE Xplore, 3 presented, 5 on the way, plus 2 journal manuscripts in preparation. Venues: ICONIP, ITC-CSCC, ICITEE, BMEiCON, IBDAP, JCSSE, iSAI-NLP (two papers), InCIT, and one more soon.">
+  <img src="assets/fern/paperhead.svg" width="100%" alt="Research 2026: ten papers in one year, 8 as first author, 2 in IEEE Xplore, 8 presented, plus 2 journal manuscripts in preparation. Venues: ICONIP, ITC-CSCC, ICITEE, BMEiCON, IBDAP, JCSSE, iSAI-NLP (two papers), InCIT and eNergetics.">
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@
 </p>
 <p align="center">
   <a href="https://watin-promfiy.vercel.app/papers/manju.pdf"><img src="assets/fern/cards/pc-manju.svg" width="49%" alt="MANJU: multi-agent framework for natural just-in-time understanding in Thai (JCSSE 2026)"></a>
-  <img src="assets/fern/cards/pc-tba.svg" width="49%" alt="Paper no. 10, title coming soon">
+  <a href="https://github.com/chrnthnkmutt/sustainable_linguistic_computing"><img src="assets/fern/cards/pc-energetics.svg" width="49%" alt="Sustainable Linguistic Computing: parameter-efficient small language models as Green AI for Thai (eNergetics 2026). On an RTX 5070 Ti, a 4B Thai model runs about 5× faster than on an Apple M5 but uses 4.1–8.2× the energy per token"></a>
 </p>
 
 <img src="assets/fern/divider.svg" width="100%" alt="">
