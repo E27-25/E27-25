@@ -33,7 +33,7 @@
 <img src="assets/fern/divider.svg" width="100%" alt="">
 
 <p align="center">
-  <img src="assets/fern/paperhead.svg" width="100%" alt="Research 2026: ten papers in one year, 8 as first author, 2 in IEEE Xplore, 8 presented, plus 2 journal manuscripts in preparation. Venues: ICONIP, ITC-CSCC, ICITEE, BMEiCON, IBDAP, JCSSE, iSAI-NLP (two papers), InCIT and eNergetics.">
+  <img src="assets/fern/paperhead.svg" width="100%" alt="Research 2026: ten papers in one year, 8 as first author, 2 in IEEE Xplore, 1 in Springer CCIS, 7 presented, plus 2 journal manuscripts in preparation. Venues: ICONIP, ITC-CSCC, ICITEE, BMEiCON, IBDAP, JCSSE, iSAI-NLP (two papers), InCIT and eNergetics.">
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 </p>
 <p align="center">
   <a href="https://watin-promfiy.vercel.app/papers/incit-thai-llm.pdf"><img src="assets/fern/cards/pc-incit-thai-llm.svg" width="49%" alt="Quantization Calibration and Speculative Decoding for On-Device Thai LLMs (InCIT 2026)"></a>
-  <a href="https://watin-promfiy.vercel.app/papers/zoonomoe.pdf"><img src="assets/fern/cards/pc-zoonomoe.svg" width="49%" alt="ZoonoMoE: voice-driven zoonotic disease surveillance (ICONIP 2026)"></a>
+  <a href="https://watin-promfiy.vercel.app/papers/zoonomoe.pdf"><img src="assets/fern/cards/pc-zoonomoe.svg" width="49%" alt="ZoonoMoE: voice-driven zoonotic disease surveillance (ICONIP 2026, published in Springer CCIS vol. 3201)"></a>
 </p>
 <p align="center">
   <a href="https://watin-promfiy.vercel.app/papers/hikari.pdf"><img src="assets/fern/cards/pc-hikari.svg" width="49%" alt="HIKARI: multi-stage vision-language prototype for medical lesion diagnosis (ITC-CSCC 2026)"></a>
