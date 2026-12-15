@@ -54,7 +54,7 @@
 </p>
 <p align="center">
   <a href="https://watin-promfiy.vercel.app/papers/manju.pdf"><img src="assets/fern/cards/pc-manju.svg" width="49%" alt="MANJU: multi-agent framework for natural just-in-time understanding in Thai (JCSSE 2026)"></a>
-  <a href="https://github.com/chrnthnkmutt/sustainable_linguistic_computing"><img src="assets/fern/cards/pc-energetics.svg" width="49%" alt="Sustainable Linguistic Computing: parameter-efficient small language models as Green AI for Thai (eNergetics 2026). On an RTX 5070 Ti, a 4B Thai model runs about 5× faster than on an Apple M5 but uses 4.1–8.2× the energy per token"></a>
+  <a href="https://watin-promfiy.vercel.app/papers/slc-energy.pdf"><img src="assets/fern/cards/pc-energetics.svg" width="49%" alt="Sustainable Linguistic Computing: parameter-efficient small language models as Green AI for Thai (eNergetics 2026). On an RTX 5070 Ti, a 4B Thai model runs about 5× faster than on an Apple M5 but uses 4.1–8.2× the energy per token"></a>
 </p>
 
 <img src="assets/fern/divider.svg" width="100%" alt="">
