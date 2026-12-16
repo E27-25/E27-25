@@ -33,7 +33,7 @@
 <img src="assets/fern/divider.svg" width="100%" alt="">
 
 <p align="center">
-  <img src="assets/fern/paperhead.svg" width="100%" alt="Research 2026: ten papers in one year, 8 as first author, 2 in IEEE Xplore, 1 in Springer CCIS, 7 presented, plus 2 journal manuscripts in preparation. Venues: ICONIP, ITC-CSCC, ICITEE, BMEiCON, IBDAP, JCSSE, iSAI-NLP (two papers), InCIT and eNergetics.">
+  <img src="assets/fern/paperhead.svg" width="100%" alt="Research 2026: ten papers in one year, 8 as first author, 6 in IEEE Xplore, 1 in Springer CCIS, 3 presented, plus 2 journal manuscripts in preparation. Venues: ICONIP, ITC-CSCC, ICITEE, BMEiCON, IBDAP, JCSSE, iSAI-NLP (two papers), InCIT and eNergetics.">
 </p>
 
 <p align="center">
